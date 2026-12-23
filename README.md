@@ -1,3 +1,5 @@
+<img align="right" src="https://images.luminyra.dev/luminyra/github/sieve/logo-v6.webp" alt="A sieve catching red berries." width="96" height="96">
+
 # sieve
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/luminyra/sieve.svg)](https://pkg.go.dev/github.com/luminyra/sieve)
@@ -15,6 +17,8 @@ sieve lets users and API clients type filters such as `status = OPEN AND -title:
 - **Small.** The standard library only. Bring your own driver.
 
 > **`OR` binds tighter than `AND`.** AIP-160 says so, to match how people speak: `a AND b OR c` means `a AND (b OR c)`, the reverse of SQL and Go. sieve follows it. Tell your users, suggest parentheses, and show them `filter.String()`, which writes the grouping out.
+
+<p align="center"><img src="https://images.luminyra.dev/luminyra/github/sieve/cover.webp" alt="A sieve holds red berries while fine grains fall into a blue bowl." width="640"></p>
 
 ## Contents
 
@@ -99,6 +103,8 @@ invalid filter at byte 26: "many" does not fit votes; expected an integer, such 
 ```
 
 Build the schema once, at startup. A `Schema` and a `Filter` are immutable and safe for concurrent use.
+
+<a href="https://images.luminyra.dev/luminyra/github/sieve/demo.webp"><img src="https://images.luminyra.dev/luminyra/github/sieve/demo.webp" alt="Open issues with 12 votes or with 3 votes on team core match. A closed issue with 12 votes on team core fails." width="960"></a>
 
 ## The language
 
