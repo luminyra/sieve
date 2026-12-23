@@ -6,6 +6,10 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-23
+
+Released as `v0.1.0`.
+
 ### Added
 
 - `New` builds a `Schema` from the fields that filters may use: strings, integers, floats, booleans, timestamps, durations, enums, string lists and string maps, each with its allowed operators and SQL column.

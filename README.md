@@ -41,10 +41,8 @@ If your API is defined in protobuf and you want functions in filters, look at [a
 
 ## Install
 
-There is no tagged version yet, so install the main branch:
-
 ```sh
-go get github.com/luminyra/sieve@main
+go get github.com/luminyra/sieve
 ```
 
 Requires Go 1.27 or later. sieve imports only the standard library.
@@ -325,7 +323,7 @@ Run `make bench` to measure compiling and matching. The [examples](example_test.
 
 ## Versioning
 
-sieve follows [semantic versioning](https://semver.org/). No version has been released yet; until v1.0 the API may change. Changes are listed in the [changelog](CHANGELOG.md).
+sieve follows [semantic versioning](https://semver.org/). Until v1.0 the API may change. Changes are listed in the [changelog](CHANGELOG.md).
 
 ## Contributing
 
